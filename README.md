@@ -87,5 +87,4 @@ CSS and JavaScript.
 - GitHub: github.com/HarisankarPadhi
 
 ---
-
 ⭐ Thanks for visiting my GitHub profile!
